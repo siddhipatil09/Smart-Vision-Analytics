@@ -1,0 +1,29 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# YOLO model weights
+*.pt
+*.onnx
+*.engine
+
+# Generated output files
+output/*
+!output/.gitkeep
+
+# Temporary files
+*.log
+*.tmp
+
+# IDE settings
+.vscode/
+
+# Environment variables
+.env
+.streamlit/secrets.toml
