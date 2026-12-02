@@ -126,3 +126,13 @@ Computer Vision | Artificial Intelligence | Machine Learning
 ---
 
 ⭐ If you find this project interesting, feel free to explore the repository!
+## 📸 Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Analytics
+![Analytics](screenshots/analytics.png)
+
+### Detection Report
+![Detection Report](screenshots/detection_report.png)
