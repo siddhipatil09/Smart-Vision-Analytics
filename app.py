@@ -1,4 +1,3 @@
-
 import streamlit as st
 import cv2
 import tempfile
@@ -16,7 +15,7 @@ from main import detect_objects, COCO_CLASSES
 
 st.set_page_config(
     page_title="Smart Vision | AI Analytics",
-    page_icon="👁️",
+    page_icon="",
     layout="wide",
     initial_sidebar_state="expanded"
 )
@@ -55,7 +54,7 @@ st.markdown("""
 st.markdown("""
 <div class="hero">
     <div class="hero-tag">AI COMPUTER VISION PLATFORM</div>
-    <div class="hero-title">👁️ Smart Vision Analytics</div>
+    <div class="hero-title"> Smart Vision Analytics</div>
     <div class="hero-subtitle">
         Intelligent Object Detection & Scene Understanding
     </div>
@@ -319,13 +318,13 @@ def section_heading(title):
 
 with st.sidebar:
 
-    st.markdown("## 👁️ Smart Vision")
+    st.markdown("##  Smart Vision")
 
     st.caption("AI-Powered Vision Analytics")
 
     st.divider()
 
-    st.markdown("### ⚙️ Detection Settings")
+    st.markdown("###  Detection Settings")
 
     model_name = st.selectbox(
     "YOLO Model",
@@ -349,7 +348,7 @@ with st.sidebar:
 
     st.divider()
 
-    st.markdown("### 🎯 Object Classes")
+    st.markdown("###  Object Classes")
 
     all_classes = list(COCO_CLASSES.values())
 
@@ -401,7 +400,7 @@ st.markdown(
     """
     <div class="hero-box">
         <h1 style="color:white; font-size:36px;">
-            👁️ Smart Vision Analytics
+             Smart Vision Analytics
         </h1>
         <p style="color:#67e8f9; font-weight:bold;">
             AI COMPUTER VISION PLATFORM
@@ -422,7 +421,7 @@ st.markdown(
 # 6. IMAGE UPLOAD WORKSPACE
 # ============================================================
 
-section_heading("📤 Upload Image")
+section_heading(" Upload Image")
 
 uploaded_file = st.file_uploader(
     "Choose an image to analyse",
@@ -439,7 +438,7 @@ if uploaded_file is None:
  st.html("""
 <div style="text-align:center; padding:30px 10px;">
 
-    <div style="font-size:55px;">🔍</div>
+    <div style="font-size:55px;"></div>
 
     <div style="font-size:24px; color:#f1f5f9;
                 font-weight:700; margin:15px 0;">
@@ -477,7 +476,7 @@ else:
     st.markdown("")
 
     if st.button(
-        "🚀 Run Object Detection",
+        "Run Object Detection",
         type="primary",
         use_container_width=True
     ):
@@ -505,7 +504,7 @@ else:
 
                 # Run detection
                 with st.spinner(
-                    "🔍 Analysing image with YOLO..."
+                    " Analysing image with YOLO..."
                 ):
 
                     (
@@ -534,7 +533,7 @@ else:
                 # 9. DETECTION OVERVIEW
                 # ====================================================
 
-                section_heading("📊 Detection Overview")
+                section_heading(" Detection Overview")
 
                 m1, m2, m3, m4 = st.columns(4)
 
@@ -570,7 +569,7 @@ else:
                 # 10. IMAGE COMPARISON
                 # ====================================================
 
-                section_heading("🖼️ Visual Inspection")
+                section_heading(" Visual Inspection")
 
                 col1, col2 = st.columns(2, gap="large")
 
@@ -599,9 +598,9 @@ else:
                 st.divider()
 
                 tab1, tab2, tab3 = st.tabs([
-                    "📈 Scene Analytics",
-                    "🔎 Detection Details",
-                    "⚡ Performance"
+                    " Scene Analytics",
+                    "Detection Details",
+                    " Performance"
                 ])
 
                 # ----------------------------------------------------
@@ -721,7 +720,7 @@ else:
 
                 st.divider()
 
-                section_heading("📥 Export Analysis")
+                section_heading(" Export Analysis")
 
                 d1, d2 = st.columns(2)
 
@@ -741,7 +740,7 @@ else:
                     with d1:
 
                         st.download_button(
-                            "⬇️ Download Annotated Image",
+                            "⬇ Download Annotated Image",
                             data=image_buffer.tobytes(),
                             file_name="smart_vision_result.jpg",
                             mime="image/jpeg",
@@ -760,7 +759,7 @@ else:
                 with d2:
 
                     st.download_button(
-                        "⬇️ Download JSON Report",
+                        "⬇ Download JSON Report",
                         data=json.dumps(
                             report,
                             indent=4,
@@ -794,7 +793,7 @@ st.html("""
         SMART VISION ANALYTICS
     </b>
     <br><br>
-    YOLOv8 · OpenCV · Python · Streamlit
+    YOLO26n· OpenCV · Python · Streamlit
     <br>
     Intelligent Vision. Meaningful Insights.
 
